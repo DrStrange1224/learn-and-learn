@@ -1,29 +1,115 @@
-#app-content{
+@font-face {
+    font-family: 'Comfortaa';
+    src: url('/src/fonts/Comfortaa.ttf') format('woff2');
+}
+
+@font-face {
+    font-family: 'Unbounded';
+    src: url('/src/fonts/Unbounded.ttf') format('woff2');
+}
+
+*{
+    font-family: 'Comfortaa';
+}
+
+#app{
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
 }
+
+/*#region TOPBAR */
 
 #top-bar-component{
     display: flex;
     flex-direction: row;
+    position: sticky;
+    background-color: rgb(187, 187, 255);
+    justify-content:space-between;
+    padding: 25px 5% 25px 20%;
+    border-radius: 50px 50px 0 0;
 }
 
 #search-component{
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
+    min-width: 30%;
 }
+
+#search-text-field{
+    width: 300px;
+    height: 30px;
+    border-style: hidden;
+    border-radius: 20px;
+    padding: 5px 10px 5px 15px;
+}
+
+#search-text-field:focus{
+    border-style: hidden;
+}
+
+#search-start-button{
+    height: 100%;
+    aspect-ratio: 1/1;
+    border-style: hidden;
+    border-width: 0;
+    border-radius: 45%;
+}
+
+#search-start-button:active{
+    filter:brightness(50%)
+}
+
+#search-start-button-icon{
+    width:20px;
+    height:20px;
+}
+
+#add-material-button{
+    background-color: goldenrod;
+    border-radius: 10px;
+    border-style: hidden;
+    padding: 0 15px 0 15px;
+}
+
+#add-material-button:active{
+    filter:brightness(50%)
+}
+
+/*#endregion */
 
 #main-content-component{
     display: flex;
     flex-direction: row;
+    background-color: red;
+    height:90%;
+    margin-top: 15px;
+    justify-content: space-between;
+    padding: 10px 10px 10px 10px;
 }
+
+/*#region LIST */
 
 #list-component{
     display: flex;
     flex-direction: column;
+    background-color: bisque;
+    width: 74%;
 }
+
+/*#endregion */
+
+/*#region FILTER */
 
 #filter-component{
     display: flex;
     flex-direction: column;
+    width: 25%;
+    position: sticky;
+    background-color: antiquewhite;
+    padding: 10px 10px 10px 10px;
 }
+
+/*#endregion */

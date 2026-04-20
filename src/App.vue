@@ -3,7 +3,7 @@ import MainContentComponent from './components/MainContentComponent.vue';
 import TopBarComponent from './components/TopBarComponent.vue';
 </script>
 
-<template id="app-content">
+<template>
   <TopBarComponent></TopBarComponent>
   <MainContentComponent></MainContentComponent>
 </template>

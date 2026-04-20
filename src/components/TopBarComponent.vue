@@ -3,9 +3,11 @@ import SearchComponent from './SearchComponent.vue';
 
 </script>
 
-<template id="top-bar-component">
-    <header>
+<template>
+    <header id="top-bar-component">
         <SearchComponent></SearchComponent>
-        <button id="add-material-button"></button>
+        <button id="add-material-button">
+            Добавить материал+
+        </button>
     </header>
 </template>

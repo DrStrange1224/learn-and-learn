@@ -4,7 +4,9 @@ import ListComponent from './ListComponent.vue';
 
 </script>
 
-<template id="main-content-component">
-    <ListComponent></ListComponent>
-    <FilterComponent></FilterComponent>
+<template>
+    <article id="main-content-component">
+        <ListComponent></ListComponent>
+        <FilterComponent></FilterComponent>
+    </article>
 </template>

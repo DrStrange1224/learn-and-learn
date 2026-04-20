@@ -1,0 +1,29 @@
+#app-content{
+    display: flex;
+    flex-direction: column;
+}
+
+#top-bar-component{
+    display: flex;
+    flex-direction: row;
+}
+
+#search-component{
+    display: flex;
+    flex-direction: row;
+}
+
+#main-content-component{
+    display: flex;
+    flex-direction: row;
+}
+
+#list-component{
+    display: flex;
+    flex-direction: column;
+}
+
+#filter-component{
+    display: flex;
+    flex-direction: column;
+}

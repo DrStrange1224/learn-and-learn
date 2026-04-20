@@ -8,6 +8,27 @@
     src: url('/src/fonts/Unbounded.ttf') format('woff2');
 }
 
+:root{
+    --first-color: #c7522a;
+    --second-color: #e5c185;
+    --third-color: #fbf2c4;
+    --fourth-color: #74a892;
+    --fifth-color: #008585;
+
+    --background: var(--first-color);
+    --top-bar-background: var(--third-color);
+    --list-background: var(--second-color);
+    --filter-background: var(--third-color);
+    --card-background: var(--fifth-color);
+
+    --top-bar-button-background: var(--second-color);
+    --filter-button-background: var(--second-color);
+}
+
+body{
+    background-color: var(--background);
+}
+
 *{
     font-family: 'Comfortaa';
 }
@@ -25,11 +46,12 @@
     display: flex;
     flex-direction: row;
     position: sticky;
-    background-color: rgb(187, 187, 255);
+    top: 0;
+    background-color: var(--top-bar-background);
     justify-content:space-between;
     padding: 25px 5% 25px 20%;
     margin: 0 10px 0 10px;
-    border-radius: 50px;
+    border-radius: 50px 50px 0 0;
 }
 
 #search-component{
@@ -57,6 +79,7 @@
     border-style: hidden;
     border-width: 0;
     border-radius: 45%;
+    background-color: var(--top-bar-button-background);
 }
 
 #search-start-button:active{
@@ -69,7 +92,7 @@
 }
 
 #add-material-button{
-    background-color: goldenrod;
+    background-color: var(--top-bar-button-background);
     border-radius: 10px;
     border-style: hidden;
     padding: 0 15px 0 15px;
@@ -96,18 +119,41 @@
     display: flex;
     flex-direction: column;
     justify-content: start;
-    background-color: bisque;
-    width: 74%;
+    background-color: var(--list-background);
+    width: 80%; /*calc(100% - 500px - 10px);*/
     border-style: hidden;
-    border-radius: 50px;
+    border-radius: 0 0 0 50px;
+    margin-right: 10px;
     align-items: center;
     padding: 10px 0 10px 0;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px grey; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background:black; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background:rgb(54, 56, 58); 
 }
 
 .card-component{
-    width:500px;
+    min-width: 100px;
+    width: 45%;
+    max-width:500px;
     height: 150px;
-    background-color: blue;
+    background-color: var(--card-background);
     margin-bottom: 15px;
     display: flex;
     flex-direction: row;
@@ -116,26 +162,47 @@
     border-radius: 25px;
 }
 
+.card-image{
+    width: 150px;
+    height: 150px;
+}
+
 .card-text{
+    max-width: calc(100% - 150px);
     display:flex;
     justify-content: space-between;
     flex-direction: column;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .card-title{
+    width: inherit;
     font-size: x-large;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 35%;
 }
 
 .card-theme{
     font-size: larger;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 30%;
 }
 
 .card-description{
     font-size: small;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 20%;
 }
 
 .card-time{
     font-size: medium;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 10%;
 }
 
 /*#endregion */
@@ -145,12 +212,13 @@
 #filter-component{
     display: flex;
     flex-direction: column;
-    width: 25%;
+    width: 400px;
     position: sticky;
-    background-color: antiquewhite;
+    right: 0;
+    background-color: var(--filter-background);
     padding: 30px 0px 50px 0px;
     border-style: hidden;
-    border-radius: 50px;
+    border-radius: 0 0 50px 0;
 }
 
 #filter-title{
@@ -182,7 +250,6 @@
 .filter-select{
     width:170px;
     height:40px;
-    background-color: rgb(255, 191, 168);
 }
 
 .filter-checkbox{
@@ -196,7 +263,7 @@
     margin: 0 15% 0 15%;
     border-radius: 20px;
     border-style: hidden;
-    background-color: rgb(187, 187, 255);
+    background-color: var(--filter-button-background);
 }
 
 #filter-submit-button:active{

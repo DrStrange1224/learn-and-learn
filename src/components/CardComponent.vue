@@ -9,14 +9,14 @@ var time = 0;
         </img>
         <div class="card-text">
             <div class="card-title">
-                НАЗВАНИЕ_МАТЕРИАЛА
+                НАЗВАНИЕ МАТЕРИАЛА sdjfksjdf sdjfksdjf
             </div>
             <div class="card-theme"">
-                ТЕМАТИКА_МАТЕРИАЛА
+                ТЕМАТИКА МАТЕРИАЛА asd asda asd asd asd
             </div>
             <div class="card-description">
-                ОПИСАНИЕ_МАТЕРИАЛА
-            </div>
+                ОПИСАНИЕ МАТЕРИАЛА asd asd asd asd asd asdas 
+            </div> 
             <div class="card-time">
                 {{ time }}
             </div>

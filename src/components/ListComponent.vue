@@ -5,8 +5,6 @@ import CardComponent from './CardComponent.vue';
 
 <template>
     <div id="list-component">
-        <CardComponent></CardComponent>
-        <CardComponent></CardComponent>
-        <CardComponent></CardComponent>
+        
     </div>
 </template>

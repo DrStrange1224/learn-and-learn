@@ -110,10 +110,16 @@
     background-color: blue;
     margin-bottom: 15px;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: space-between;
     padding: 50px;
     border-radius: 25px;
+}
+
+.card-text{
+    display:flex;
+    justify-content: space-between;
+    flex-direction: column;
 }
 
 .card-title{

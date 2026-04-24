@@ -1,0 +1,98 @@
+#main{
+    display: flex;
+    flex-direction: row;
+    height:90%;
+    margin-top: 15px;
+    justify-content: space-between;
+    padding: 10px 10px 10px 10px;
+}
+
+#list-component{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    background-color: var(--list-background);
+    width: 80%; /*calc(100% - 500px - 10px);*/
+    border-style: hidden;
+    border-radius: 0 0 0 50px;
+    margin-right: 10px;
+    align-items: center;
+    padding: 10px 0 10px 0;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px grey; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background:black; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background:rgb(54, 56, 58); 
+}
+
+.card-component{
+    min-width: 100px;
+    width: 45%;
+    max-width:500px;
+    height: 150px;
+    background-color: var(--card-background);
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 50px;
+    border-radius: 25px;
+}
+
+.card-image{
+    width: 150px;
+    height: 150px;
+}
+
+.card-text{
+    max-width: calc(100% - 150px);
+    display:flex;
+    justify-content: space-between;
+    flex-direction: column;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-title{
+    width: inherit;
+    font-size: x-large;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 35%;
+}
+
+.card-theme{
+    font-size: larger;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 30%;
+}
+
+.card-description{
+    font-size: small;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 20%;
+}
+
+.card-time{
+    font-size: medium;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-height: 10%;
+}

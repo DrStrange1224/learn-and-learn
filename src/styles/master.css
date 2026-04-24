@@ -1,0 +1,49 @@
+@import url(header.css);
+@import url(main.css);
+@import url(filter.css);
+@import url(footer.css);
+
+@font-face {
+    font-family: 'Comfortaa';
+    src: url('/src/fonts/Comfortaa.ttf') format('woff2');
+}
+
+@font-face {
+    font-family: 'Unbounded';
+    src: url('/src/fonts/Unbounded.ttf') format('woff2');
+}
+
+:root{
+    --first-color: #c7522a;
+    --second-color: #e5c185;
+    --third-color: #fbf2c4;
+    --fourth-color: #74a892;
+    --fifth-color: #008585;
+
+    --background: var(--first-color);
+    --header-background: var(--third-color);
+    --list-background: var(--second-color);
+    --filter-background: var(--third-color);
+    --card-background: var(--fifth-color);
+
+    --top-bar-button-background: var(--second-color);
+    --filter-button-background: var(--second-color);
+}
+
+body{
+    background-color: var(--background);
+    height: 100%;
+    overflow-x: hidden;
+}
+
+*{
+    font-family: 'Comfortaa';
+}
+
+#app{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+}

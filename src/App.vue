@@ -12,6 +12,10 @@ function addMaterial(){
 
 }
 
+function finishAddMaterial(){
+    
+}
+
 </script>
 
 <template>
@@ -32,6 +36,10 @@ function addMaterial(){
 
         <button class="header-button" v-on:click="addMaterial">
             Добавить материал+
+        </button>
+
+        <button class="header-button" v-if="router.currentRoute.value.name == EROUTES.ADDMATERIAL" v-on:click="finishAddMaterial()">
+            Завершить добавление материала
         </button>
     </header>
 

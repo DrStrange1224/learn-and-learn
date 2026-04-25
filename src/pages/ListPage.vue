@@ -6,7 +6,7 @@ import { fillCardList } from '@/api';
 import { onMounted } from 'vue';
 
 onMounted(() => {
-    fillCardList("list-component")
+    //fillCardList("list-component")
 })
 
 </script>

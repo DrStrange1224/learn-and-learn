@@ -1,0 +1,35 @@
+#addmaterial{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: var(--list-background);
+    grid-row: 2;
+    grid-column: 1 / span 2;
+    padding: 5px 10px 5px 10px;
+}
+
+#addmaterial-section{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+#addtest-aside{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+#add-test-button{
+    margin-top: 30px;
+    width: fit-content;
+    margin-left: 43%;
+}

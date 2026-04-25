@@ -3,9 +3,12 @@
     flex-direction: row;
     background-color: var(--header-background);
     justify-content: space-around;
-    padding-top: 5vh;
+    padding-top: 2vh;
     padding-bottom: 2vh;
     margin: -2vw -2vw 0 -2vw;
+    top: 0;
+    position: sticky;
+    z-index: 1;
 }
 
 #header>button,input{

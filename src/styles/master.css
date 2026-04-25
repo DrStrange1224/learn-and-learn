@@ -22,6 +22,7 @@
 
     --background: var(--first-color);
     --header-background: var(--third-color);
+    --footer-background: var(--third-color);
     --list-background: var(--second-color);
     --filter-background: var(--third-color);
     --card-background: var(--fifth-color);
@@ -32,7 +33,7 @@
 
 body{
     background-color: var(--background);
-    height: 100%;
+    height: 100vh;
     overflow-x: hidden;
 }
 

@@ -42,7 +42,7 @@ onMounted(() => {
 
     <main id="main">
         
-        <div id="list-component"></div>
+        <section id="list-component"></section>
 
         <aside id="filter">
             <FilterComponent/>
@@ -51,6 +51,8 @@ onMounted(() => {
     </main>
 
     <footer id="footer">
-
+        <div class="footer-div">
+            Copyright 2026
+        </div>
     </footer>
 </template>

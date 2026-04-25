@@ -1,42 +1,50 @@
+<script setup lang="ts">
+
+</script>
+
 <template>
-    <h1 id="filter-title">Фильтр</h1>
-    <form id="filter-form">
+    <h1 class="filter-title">Фильтр</h1>
+    <form class="filter-form">
 
         <div id="filter-row-list">
             <div class="filter-row">
-                <label id="filter-theme-label">
+
+                <label class="filter-label">
                     Тематика
                 </label>
-                <select id="filter-theme-select" class="filter-select">
+                <select class="filter-select">
                     <option value="" selected="true">
                         Любая тематика
                     </option>
                 </select>
+
             </div>
 
             <div class="filter-row">
-                <label id="filter-time-label">
+
+                <label class="filter-label">
                     Время чтения
                 </label>
-                <select id="filter-time-select" class="filter-select">
+                <select class="filter-select">
                     <option value="" selected="true">
                         Любое время
                     </option>
                 </select>
+
             </div>
 
             <div class="filter-row">
-                <label id="filter-test-label">
+
+                <label class="filter-label">
                     Наличие теста
                 </label>
-                <input type="checkbox" id="filter-test-checkbox" value="filter_has_test" class="filter-checkbox">
+                <input type="checkbox" id="filter-test-checkbox" value="filter_has_test" class="filter-checkbox"/>
+                
             </div>
         </div>
 
-        <button id="filter-submit-button">
-            <label id="filter-submit-button-label">
-                Отфильтровать
-            </label>
+        <button class="filter-button">
+            Отфильтровать
         </button>
     </form>
 </template>

@@ -1,12 +1,10 @@
 #footer{
     display: flex;
     background-color: var(--footer-background);
-    position: sticky;
-    bottom: 0;
-    padding-top: 2vh;
-    padding-bottom: 5vh;
-    margin: 0 -2vw -2vw -2vw;
     z-index: 1;
+    grid-row: 3;
+    grid-column: 1 / span 2;
+    align-items: center;
 }
 
 .footer-div{

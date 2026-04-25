@@ -1,7 +1,8 @@
 @import url(header.css);
-@import url(main.css);
+@import url(list.css);
 @import url(filter.css);
 @import url(footer.css);
+@import url(card.css);
 
 @font-face {
     font-family: 'Comfortaa';
@@ -33,7 +34,7 @@
 
 body{
     background-color: var(--background);
-    height: 100vh;
+    height: 98vh;
     overflow-x: hidden;
 }
 
@@ -42,7 +43,10 @@ body{
 }
 
 #app{
-    display: flex;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 1fr 8fr 1fr;
+    row-gap: 1%;
     flex-direction: column;
     justify-content: space-between;
     height: 100%;

@@ -3,20 +3,13 @@
     flex-direction: row;
     background-color: var(--header-background);
     justify-content: space-around;
-    padding-top: 2vh;
-    padding-bottom: 2vh;
-    margin: -2vw -2vw 0 -2vw;
-    top: 0;
-    position: sticky;
     z-index: 1;
+    grid-column: 1 / span 2;
+    grid-row: 1;
+    padding: 22px 0 22px 0;
 }
 
-#header>button,input{
-    padding-top: 1.5vh;
-    padding-bottom: 1.5vh;
-}
-
-#search-block{
+.search-block{
     display: flex;
     flex-direction: row;
     justify-content: space-between;

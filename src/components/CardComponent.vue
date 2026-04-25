@@ -1,25 +1,30 @@
 <script setup lang="ts">
+import {router} from '@/router'
+
 var time = 0;
+
+function onCardClicked(){
+    router.push('/material')
+    console.log(router.currentRoute.value)
+}
 </script>
 
 <template>
-    <div class="card-component">
-        <img src="/public/favicon.ico" class="card-image">
-
-        </img>
+    <RouterLink to="/material" class="card-component">
+        <img src="/public/favicon.ico" class="card-image"/>
         <div class="card-text">
             <div class="card-title">
-                НАЗВАНИЕ МАТЕРИАЛА sdjfksjdf sdjfksdjf
+                НАЗВАНИЕ МАТЕРИАЛА
             </div>
-            <div class="card-theme"">
-                ТЕМАТИКА МАТЕРИАЛА asd asda asd asd asd
+            <div class="card-theme">
+                ТЕМАТИКА МАТЕРИАЛА
             </div>
             <div class="card-description">
-                ОПИСАНИЕ МАТЕРИАЛА asd asd asd asd asd asdas 
-            </div> 
+                ОПИСАНИЕ МАТЕРИАЛА
+            </div>
             <div class="card-time">
                 {{ time }}
             </div>
         </div>
-    </div>
+    </RouterLink>
 </template>

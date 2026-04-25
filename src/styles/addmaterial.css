@@ -1,4 +1,4 @@
-#addmaterial{
+#add-material{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -6,9 +6,27 @@
     grid-row: 2;
     grid-column: 1 / span 2;
     padding: 5px 10px 5px 10px;
+    height: 100%;
+    overflow: hidden;
 }
 
-#addmaterial-section{
+#add-text-section{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding: 0 15px 0 15px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+#add-text-block-button{
+    width: fit-content;
+    margin-top: 15px;
+    padding: 5px 5px 5px 5px;
+}
+
+#add-test-aside{
     height: 100%;
     width: 50%;
     display: flex;
@@ -18,18 +36,33 @@
     overflow-x: hidden;
 }
 
-#addtest-aside{
-    height: 100%;
-    width: 50%;
-    display: flex;
-    flex-direction: column;
-    justify-content: start;
-    overflow-y: scroll;
-    overflow-x: hidden;
-}
-
-#add-test-button{
+#start-add-test-button{
     margin-top: 30px;
     width: fit-content;
     margin-left: 43%;
+}
+
+.input-text-block{
+    width: 100%;
+    margin-top: 15px;
+}
+
+.input-block-title{
+    width: 90%;
+    font-size: larger;
+    padding: 5px 5px 5px 5px;
+}
+
+.input-block-content{
+    width: 90%;
+    min-height: 140px;
+    height: fit-content;
+    field-sizing: content;
+    resize: none;
+    padding: 5px 5px 5px 5px;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
 }

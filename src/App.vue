@@ -9,11 +9,11 @@ function startSearch(){
 }
 
 function addMaterial(){
-
+    router.push(EROUTES.ADDMATERIAL);
 }
 
 function finishAddMaterial(){
-    
+
 }
 
 </script>

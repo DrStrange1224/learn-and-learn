@@ -12,7 +12,7 @@ onMounted(() => {
 </script>
 
 <template>
-    <section id="list-component">
+    <section id="list">
         
     </section>
 

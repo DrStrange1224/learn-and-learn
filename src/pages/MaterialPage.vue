@@ -2,7 +2,7 @@
 </script>
 
 <template>
-    <section id="material-section">
+    <section id="material">
         
     </section>
 </template>

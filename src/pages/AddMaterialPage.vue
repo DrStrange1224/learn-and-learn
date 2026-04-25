@@ -3,47 +3,62 @@
 import { ref } from 'vue';
 import { type Question, type TextBlock } from '@/types';
 import InputTextBlockComponent from '@/components/InputTextBlockComponent.vue';
+import QuestionBlockComponent from '@/components/QuestionBlockComponent.vue';
 
 var section = (document.getElementById("list-input-blocks") as HTMLElement);
 var hasTest = ref(false);
-var textBlocks = ref(Array<TextBlock>())
+
+var textBlockArray = ref(Array<TextBlock>());
+var textBlockID = ref(0);
+
+var questionsArray = ref(Array<Question>());
 
 function addInputBlock(){
-    textBlocks.value.push(Object() as TextBlock)
+    textBlockArray.value.push(Object() as TextBlock);
+    textBlockArray.value.at(-1)!.id = textBlockID.value;
+    textBlockArray.value.at(-1)!.deleted = false;
+    textBlockID.value++;
 }
 
 function addTest(){
-    hasTest.value = true
+    hasTest.value = true;
 }
 
 function addQuestion(){
     
 }
 
+function onDeleteBlock(textBlock : TextBlock){
+    // for (var i in textBlockArray.value){
+    //     if (textBlockArray.value[i]!.id == textBlock.id){
+    //         textBlockArray.value[i]!.deleted = true
+    //     }
+    // }
+    console.log(textBlockArray.value)
+}
+
 </script>
 
 <template>
-    <div id="addmaterial">
-        <section id="addmaterial-section">
-            <form id="list-input-blocks" v-for="textBlock in textBlocks">
-                <InputTextBlockComponent :text-block="textBlock"/>
+    <div id="add-material">
+        <section id="add-text-section">
+            <form id="input-text-blocks-form" v-for="textBlock in textBlockArray">
+                <InputTextBlockComponent :text-block="textBlock" v-on:delete-block="onDeleteBlock(textBlock)"/>
             </form>
 
-            <button id="add-block-button" v-on:click="addInputBlock()">
+            <button id="add-text-block-button" v-on:click="addInputBlock()">
                 Добавить текстовый блок
             </button>
         </section>
 
-        <aside id="addtest-aside">
-            <button id="add-test-button" v-if="!hasTest" v-on:click="addTest()">
+        <aside id="add-test-aside">
+            <button id="start-add-test-button" v-if="!hasTest" v-on:click="addTest()">
                 Добавить тест
             </button>
 
-            <div id="input-questions-list" v-if="hasTest" v-for="value in textBlocks">
-                <input class="question-name" type="text" value=""/>
-                <hr>
-                <input class="" type="text" value=""/>
-            </div>
+            <form id="input-test-questions-form" v-if="hasTest" v-for="value in questionsArray">
+                <QuestionBlockComponent/> <!--TODO pass Question type object-->
+            </form>
 
             <button id="add-question-button" v-if="hasTest" v-on:click="addQuestion()">
                 Добавить вопрос

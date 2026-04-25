@@ -13,11 +13,14 @@ export interface CardData{
 }
 
 export interface TextBlock{
+    id : Number,
     title : string,
     content : string,
+    deleted : Boolean
 }
 
 export interface Question{
+    id : Number,
     question : string,
     ans1 : string,
     ans2 : string,

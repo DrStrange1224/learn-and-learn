@@ -19,9 +19,6 @@ function onCardClicked(){
             <div class="card-theme">
                 ТЕМАТИКА МАТЕРИАЛА
             </div>
-            <div class="card-description">
-                ОПИСАНИЕ МАТЕРИАЛА
-            </div>
             <div class="card-time">
                 {{ time }}
             </div>

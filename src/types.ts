@@ -16,7 +16,6 @@ export interface TextBlock{
     id : Number,
     title : string,
     content : string,
-    deleted : Boolean
 }
 
 export interface Question{

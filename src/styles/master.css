@@ -54,3 +54,14 @@ body{
     height: 100%;
     width: 100%;
 }
+
+.row{
+    display: flex;
+    flex-direction: row;
+    width:100%;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+}

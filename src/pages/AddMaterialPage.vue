@@ -1,40 +1,42 @@
 <script setup lang="ts">
 
-import { ref } from 'vue';
-import { type Question, type TextBlock } from '@/types';
-import InputTextBlockComponent from '@/components/InputTextBlockComponent.vue';
-import QuestionBlockComponent from '@/components/QuestionBlockComponent.vue';
+import { ref } from 'vue'
+import { type Question, type TextBlock } from '@/types'
+import InputTextBlockComponent from '@/components/add-material-page/InputTextBlockComponent.vue'
+import InputQuestionBlockComponent from '@/components/add-material-page/InputQuestionBlockComponent.vue'
 
-var section = (document.getElementById("list-input-blocks") as HTMLElement);
-var hasTest = ref(false);
+var hasTest = ref(false)
 
-var textBlockArray = ref(Array<TextBlock>());
-var textBlockID = ref(0);
+var textBlockArray = ref(Array<TextBlock>())
+var textBlockID = ref(0)
+var textBlockForm = document.getElementById('input-text-blocks-form')
 
-var questionsArray = ref(Array<Question>());
+var questionsArray = ref(Array<Question>())
+var questionID = ref(0)
 
 function addInputBlock(){
-    textBlockArray.value.push(Object() as TextBlock);
-    textBlockArray.value.at(-1)!.id = textBlockID.value;
-    textBlockArray.value.at(-1)!.deleted = false;
-    textBlockID.value++;
+    textBlockArray.value.push(Object() as TextBlock)
+    textBlockArray.value.at(-1)!.id = textBlockID.value
+    textBlockID.value++
 }
 
 function addTest(){
-    hasTest.value = true;
+    hasTest.value = true
+}
+
+function onDeleteTextBlock(textBlock : TextBlock){
+    for(let i in textBlockArray.value){
+        if (textBlockArray.value[i]!.id == textBlock.id){
+            delete textBlockArray.value[i]
+        }
+    }
+    textBlockForm!.innerHTML = ""
 }
 
 function addQuestion(){
-    
-}
-
-function onDeleteBlock(textBlock : TextBlock){
-    // for (var i in textBlockArray.value){
-    //     if (textBlockArray.value[i]!.id == textBlock.id){
-    //         textBlockArray.value[i]!.deleted = true
-    //     }
-    // }
-    console.log(textBlockArray.value)
+    questionsArray.value.push(Object() as Question)
+    questionsArray.value.at(-1)!.id = questionID.value
+    questionID.value++
 }
 
 </script>
@@ -42,8 +44,8 @@ function onDeleteBlock(textBlock : TextBlock){
 <template>
     <div id="add-material">
         <section id="add-text-section">
-            <form id="input-text-blocks-form" v-for="textBlock in textBlockArray">
-                <InputTextBlockComponent :text-block="textBlock" v-on:delete-block="onDeleteBlock(textBlock)"/>
+            <form id="input-text-blocks-form" v-for="textBlock of textBlockArray">
+                <InputTextBlockComponent v-on:delete-self="onDeleteTextBlock(textBlock)" :text-block="textBlock"/>
             </form>
 
             <button id="add-text-block-button" v-on:click="addInputBlock()">
@@ -52,15 +54,16 @@ function onDeleteBlock(textBlock : TextBlock){
         </section>
 
         <aside id="add-test-aside">
+            <p v-if="hasTest">Чтобы добавить вопрос, нажмите на кнопку "Добавить вопрос". Введите вопрос в соответствующее поле, введите варианты ответа и выберите правильный.</p>
             <button id="start-add-test-button" v-if="!hasTest" v-on:click="addTest()">
                 Добавить тест
             </button>
 
-            <form id="input-test-questions-form" v-if="hasTest" v-for="value in questionsArray">
-                <QuestionBlockComponent/> <!--TODO pass Question type object-->
+            <form id="input-test-questions-form" v-if="hasTest" v-for="question of questionsArray">
+                <InputQuestionBlockComponent :question="question"/>
             </form>
 
-            <button id="add-question-button" v-if="hasTest" v-on:click="addQuestion()">
+            <button id="add-question-block-button" v-if="hasTest" v-on:click="addQuestion()">
                 Добавить вопрос
             </button>
         </aside>

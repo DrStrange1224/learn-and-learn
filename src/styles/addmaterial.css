@@ -34,6 +34,7 @@
     justify-content: start;
     overflow-y: scroll;
     overflow-x: hidden;
+    padding: 0 10px 0 10px;
 }
 
 #start-add-test-button{
@@ -62,7 +63,21 @@
     padding: 5px 5px 5px 5px;
 }
 
-.row{
-    display: flex;
-    flex-direction: row;
+.input-question-block{
+    width: 100%;
+    margin-top: 15px;
+}
+
+#add-question-block-button{
+    width: fit-content;
+    margin-top: 15px;
+    padding: 5px 5px 5px 5px;
+}
+
+.input-question-name{
+    width: 98%;
+}
+
+.input-question-answer{
+    width: 100%;
 }

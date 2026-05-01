@@ -1,9 +1,9 @@
 <script setup lang="ts">
 
-import CardComponent from '@/components/CardComponent.vue';
-import FilterComponent from '@/components/FilterComponent.vue';
-import { fillCardList } from '@/api';
-import { onMounted } from 'vue';
+import CardComponent from '@/components/list-page/CardComponent.vue'
+import FilterComponent from '@/components/list-page/FilterComponent.vue'
+import { fillCardList } from '@/api'
+import { onMounted } from 'vue'
 
 onMounted(() => {
     //fillCardList("list-component")
